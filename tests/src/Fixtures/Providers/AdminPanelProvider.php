@@ -42,6 +42,7 @@ use Filament\Tests\Fixtures\Pages\DateTimePickerBrowserTest;
 use Filament\Tests\Fixtures\Pages\DissociateBulkActionBrowserTest;
 use Filament\Tests\Fixtures\Pages\DropdownBrowserTest;
 use Filament\Tests\Fixtures\Pages\FieldAccessibilityBrowserTest;
+use Filament\Tests\Fixtures\Pages\FileUploadAsyncSnapshotBrowserTest;
 use Filament\Tests\Fixtures\Pages\FileUploadBrowserTest;
 use Filament\Tests\Fixtures\Pages\FileUploadPasteBrowserTest;
 use Filament\Tests\Fixtures\Pages\FiltersModalBrowserTest;
@@ -190,6 +191,7 @@ class AdminPanelProvider extends PanelProvider
                 LazySchemaLoadingBrowserTest::class,
                 DissociateBulkActionBrowserTest::class,
                 FieldAccessibilityBrowserTest::class,
+                FileUploadAsyncSnapshotBrowserTest::class,
                 FileUploadBrowserTest::class,
                 FileUploadPasteBrowserTest::class,
                 FiltersModalBrowserTest::class,
