@@ -768,7 +768,6 @@ export default function fileUploadFormComponent({
             const uploadedFiles = await this.$callSchemaComponentMethod(
                 'getUploadedFiles',
                 {},
-                { async: true },
             )
 
             this.fileKeyIndex = uploadedFiles ?? {}
